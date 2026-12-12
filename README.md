@@ -15,13 +15,46 @@ Profissional de infraestrutura de TI com atuação em administração de ambient
 - **Telecom:** FreeSWITCH, FusionPBX, HOMER, Heplify, SIP e RTCP.
 - **Operações:** troubleshooting, gestão de incidentes, mudanças, documentação e planos de rollback.
 
-## Portfólio público
+## Portfólio de projetos
 
-### [Zabbix + n8n + IA — Triagem inteligente de alertas](https://github.com/CleberDevOps/zabbix-n8n-ai-alerts)
+### Observabilidade e infraestrutura
 
-Projeto de automação para enriquecimento, classificação e encaminhamento de alertas de infraestrutura com apoio de inteligência artificial.
+| Projeto | Contribuição e tecnologias |
+| --- | --- |
+| [Zabbix + n8n + IA](https://github.com/CleberDevOps/zabbix-n8n-ai-alerts) | Triagem e roteamento de alertas com IA, webhooks e API Zabbix. Documentação pública; workflow executável não publicado. |
+| Plataforma integrada de observabilidade | Desenvolvimento de interface web para hosts, incidentes, SSL, métricas e armazenamento S3. Node.js, Zabbix API, Grafana e Docker. |
+| Proxmox VM Audit | Inventário, conciliação de recursos e relatórios de auditoria. Proxmox API, Node.js, PostgreSQL e PDFKit. |
+| Grafana Infrastructure Monitoring | Implantação e administração de dashboards, integração de fontes e operação containerizada. |
 
-O repositório apresenta documentação funcional, arquitetura e demonstrações visuais. O workflow executável não está publicado.
+### DevOps e inteligência artificial
+
+| Projeto | Contribuição e tecnologias |
+| --- | --- |
+| DevOps AI Skills Framework | Framework experimental de competências para agentes de IA, com políticas operacionais, cenários de testes e critérios de homologação. Em evolução. |
+
+### Telecomunicações
+
+| Projeto | Contribuição e tecnologias |
+| --- | --- |
+| SIP Observability Stack | Implantação e integração de HOMER 7, Heplify, HEPv3, PostgreSQL, Loki e Docker Compose. |
+| HOMER 11 | Trabalho com plataforma de captura e observabilidade telecom de código aberto. HOMER é um projeto de terceiros. |
+
+### Aplicações e integrações
+
+| Projeto | Contribuição e tecnologias |
+| --- | --- |
+| Zammad Service Desk Portal | Desenvolvimento e integração de portal de atendimento, filas, permissões e indicadores. React, Node.js, Fastify, Prisma e Redis. |
+| Service Desk Operations Portal | Customização e sustentação de implantação dedicada de portal de atendimento, com sincronização de eventos e integração Zammad. |
+| Client Self-Service Portal | Portal de autoatendimento com integração WHMCS e Zammad para serviços, faturamento e chamados. |
+
+### Segurança e projetos experimentais
+
+| Projeto | Contribuição e tecnologias |
+| --- | --- |
+| Secrets Management Stack | Implantação e sustentação de cofre de credenciais baseado no Passbolt Community Edition, MariaDB e Docker Compose. |
+| Launcher Android experimental | Estudo de interface de multimídia com integração de mapas e mídia. Código experimental, sem validação de APK funcional declarada. |
+
+> Os projetos sem link são privados. As descrições apresentam contribuições técnicas em termos genéricos, sem divulgar código, clientes, credenciais ou detalhes de produção. Ferramentas de terceiros não são apresentadas como criações próprias.
 
 ## Áreas de desenvolvimento
 
